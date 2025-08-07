@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cristiano Tech World</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+    body {
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background-color: #0057b8;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #0057b8;
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul li {
+      margin: 10px 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #0057b8;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #0057b8;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      margin-top: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 24px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cristiano Tech World</h1>
+    <p>Soluções em informática em Boituva - SP</p>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <ul>
+      <li>💻 Manutenção de computadores e notebooks</li>
+      <li>🛠️ Montagem de PCs personalizados</li>
+      <li>🌐 Instalação e suporte em redes</li>
+      <li>🖨️ Venda de peças e acessórios de informática</li>
+    </ul>
+    <a class="btn" href="https://wa.me/5515991377107" target="_blank">📲 Solicitar Orçamento</a>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>Com anos de experiência no mercado de informática, a <strong>Cristiano Tech World</strong> atende clientes em Boituva e região, oferecendo serviços técnicos com qualidade, confiança e preço justo.</p>
+    <p>Nosso compromisso é manter seu computador funcionando com desempenho máximo, seja para uso pessoal, profissional ou gamer.</p>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Entre em contato conosco pelo formulário ou pelo WhatsApp:</p>
+
+    <form action="https://formsubmit.co/cristianotechworld@gmail.com" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cristiano Tech World - Todos os direitos reservados</p>
+    <p>Desenvolvido com 💻 por Cristiano</p>
+  </footer>
+
+  <!-- Botão WhatsApp -->
+  <a id="whatsapp-btn" href="https://wa.me/5515991377107" target="_blank">💬</a>
+
+</body>
+</html>
